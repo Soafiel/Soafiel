@@ -5,7 +5,6 @@
 **Applied Informatics Student & Software Developer**
 
 [![GitHub](https://img.shields.io/badge/GITHUB-SOAFIEL-181717?style=flat&logo=github&logoColor=FF69B4)](https://github.com/Soafiel)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-MAREK_SOPEL-181717?style=flat&labelColor=FF69B4)](https://www.linkedin.com/in/marek-sopel-44961b446/)
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT_ME-181717?style=flat&logo=gmail&logoColor=FF69B4)](mailto:sopm702@gmail.com)
 
 </div>
